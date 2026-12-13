@@ -1,0 +1,90 @@
+# Checks ileco1.com every 15 minutes, sends pushes for new notices, and
+# publishes outages.json for the app.
+#
+# Data lives on the `bantay-data` branch, not on main:
+#   state.json    posts already handled, so nothing is sent twice
+#   outages.json  read by the app from
+#                 https://raw.githubusercontent.com/<owner>/<repo>/bantay-data/outages.json
+# The branch is rewritten as a single commit on every run, so it does not
+# grow and never conflicts with work on main.
+#
+# Setup: add the Firebase service-account JSON as the repository secret
+# FCM_SERVICE_ACCOUNT (Settings > Secrets and variables > Actions). Without
+# it the job runs as a dry run: it still publishes outages.json but sends no
+# pushes.
+
+name: Check ileco1.com
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # GitHub may start runs late, or skip some, when busy
+  workflow_dispatch: {}       # "Run workflow" button, for testing
+
+permissions:
+  contents: write             # push the bantay-data branch
+
+concurrency:
+  group: bantay               # never two runs at once (they share state.json)
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Restore state from the bantay-data branch
+        run: |
+          mkdir -p backend/data
+          if git fetch --quiet --depth=1 origin bantay-data; then
+            git show FETCH_HEAD:state.json > backend/data/state.json
+            echo "Restored state.json ($(wc -c < backend/data/state.json) bytes)"
+          else
+            echo "No bantay-data branch yet: first run records current posts without alerting."
+          fi
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install
+        run: pip install -r backend/requirements.txt
+
+      - name: Check for notices and send pushes
+        working-directory: backend
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+        run: |
+          args=()
+          if [ -n "$FCM_SERVICE_ACCOUNT" ]; then
+            printf '%s' "$FCM_SERVICE_ACCOUNT" > "$RUNNER_TEMP/fcm.json"
+            args=(--fcm-credentials "$RUNNER_TEMP/fcm.json")
+          else
+            echo "::warning::FCM_SERVICE_ACCOUNT secret is not set: dry run, no pushes sent."
+          fi
+          python -m bantay "${args[@]}"
+
+      - name: Remove credentials
+        if: always()
+        run: rm -f "$RUNNER_TEMP/fcm.json"
+
+      - name: Publish state.json and outages.json to bantay-data
+        working-directory: backend/data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cat > README.md <<'EOF'
+          Written by .github/workflows/bantay.yml on every run; do not edit.
+          The app reads outages.json from this branch.
+          EOF
+          git init --quiet --initial-branch=bantay-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md state.json outages.json
+          git commit --quiet -m "Data as of $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet --force \
+            "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            bantay-data:bantay-data
