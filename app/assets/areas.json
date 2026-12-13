@@ -1,0 +1,2672 @@
+{
+ "source": "PSGC (Philippine Statistics Authority), via psgc.gitlab.io",
+ "fetched": "2026-12-13",
+ "municipalities": [
+  {
+   "name": "Alimodian",
+   "topic": "ileco1_alimodian",
+   "psgc": "0603002000",
+   "barangays": [
+    {
+     "name": "Abang-abang",
+     "psgc": "0603002001"
+    },
+    {
+     "name": "Agsing",
+     "psgc": "0603002002"
+    },
+    {
+     "name": "Atabay",
+     "psgc": "0603002003"
+    },
+    {
+     "name": "Ba-ong",
+     "psgc": "0603002004"
+    },
+    {
+     "name": "Bagsakan",
+     "psgc": "0603002006"
+    },
+    {
+     "name": "Baguingin-Lanot",
+     "psgc": "0603002005"
+    },
+    {
+     "name": "Bagumbayan-Ilajas",
+     "psgc": "0603002007"
+    },
+    {
+     "name": "Balabago",
+     "psgc": "0603002008"
+    },
+    {
+     "name": "Ban-ag",
+     "psgc": "0603002009"
+    },
+    {
+     "name": "Bancal",
+     "psgc": "0603002010"
+    },
+    {
+     "name": "Binalud",
+     "psgc": "0603002011"
+    },
+    {
+     "name": "Bugang",
+     "psgc": "0603002012"
+    },
+    {
+     "name": "Buhay",
+     "psgc": "0603002014"
+    },
+    {
+     "name": "Bulod",
+     "psgc": "0603002015"
+    },
+    {
+     "name": "Cabacanan Proper",
+     "psgc": "0603002017"
+    },
+    {
+     "name": "Cabacanan Rizal",
+     "psgc": "0603002018"
+    },
+    {
+     "name": "Cagay",
+     "psgc": "0603002019"
+    },
+    {
+     "name": "Coline",
+     "psgc": "0603002020"
+    },
+    {
+     "name": "Coline-Dalag",
+     "psgc": "0603002021"
+    },
+    {
+     "name": "Cunsad",
+     "psgc": "0603002022"
+    },
+    {
+     "name": "Cuyad",
+     "psgc": "0603002023"
+    },
+    {
+     "name": "Dalid",
+     "psgc": "0603002024"
+    },
+    {
+     "name": "Dao",
+     "psgc": "0603002025"
+    },
+    {
+     "name": "Gines",
+     "psgc": "0603002026"
+    },
+    {
+     "name": "Ginomoy",
+     "psgc": "0603002027"
+    },
+    {
+     "name": "Ingwan",
+     "psgc": "0603002028"
+    },
+    {
+     "name": "Laylayan",
+     "psgc": "0603002029"
+    },
+    {
+     "name": "Lico",
+     "psgc": "0603002030"
+    },
+    {
+     "name": "Luan-luan",
+     "psgc": "0603002031"
+    },
+    {
+     "name": "Malamboy-Bondolan",
+     "psgc": "0603002033"
+    },
+    {
+     "name": "Malamhay",
+     "psgc": "0603002032"
+    },
+    {
+     "name": "Mambawi",
+     "psgc": "0603002034"
+    },
+    {
+     "name": "Manasa",
+     "psgc": "0603002035"
+    },
+    {
+     "name": "Manduyog",
+     "psgc": "0603002036"
+    },
+    {
+     "name": "Pajo",
+     "psgc": "0603002037"
+    },
+    {
+     "name": "Pianda-an Norte",
+     "psgc": "0603002038"
+    },
+    {
+     "name": "Pianda-an Sur",
+     "psgc": "0603002039"
+    },
+    {
+     "name": "Poblacion",
+     "psgc": "0603002054"
+    },
+    {
+     "name": "Punong",
+     "psgc": "0603002041"
+    },
+    {
+     "name": "Quinaspan",
+     "psgc": "0603002042"
+    },
+    {
+     "name": "Sinamay",
+     "psgc": "0603002043"
+    },
+    {
+     "name": "Sulong",
+     "psgc": "0603002044"
+    },
+    {
+     "name": "Taban-Manguining",
+     "psgc": "0603002045"
+    },
+    {
+     "name": "Tabug",
+     "psgc": "0603002046"
+    },
+    {
+     "name": "Tarug",
+     "psgc": "0603002047"
+    },
+    {
+     "name": "Tugaslon",
+     "psgc": "0603002048"
+    },
+    {
+     "name": "Ubodan",
+     "psgc": "0603002049"
+    },
+    {
+     "name": "Ugbo",
+     "psgc": "0603002050"
+    },
+    {
+     "name": "Ulay-Bugang",
+     "psgc": "0603002051"
+    },
+    {
+     "name": "Ulay-Hinablan",
+     "psgc": "0603002052"
+    },
+    {
+     "name": "Umingan",
+     "psgc": "0603002053"
+    }
+   ]
+  },
+  {
+   "name": "Guimbal",
+   "topic": "ileco1_guimbal",
+   "psgc": "0603020000",
+   "barangays": [
+    {
+     "name": "Anono-o",
+     "psgc": "0603020001"
+    },
+    {
+     "name": "Bacong",
+     "psgc": "0603020002"
+    },
+    {
+     "name": "Bagumbayan Pob.",
+     "psgc": "0603020003",
+     "aliases": [
+      "Bagumbayan-Granada"
+     ]
+    },
+    {
+     "name": "Balantad-Carlos Fruto (Pob.)",
+     "psgc": "0603020004"
+    },
+    {
+     "name": "Baras",
+     "psgc": "0603020005"
+    },
+    {
+     "name": "Binanua-an",
+     "psgc": "0603020006"
+    },
+    {
+     "name": "Bongol San Miguel",
+     "psgc": "0603020008"
+    },
+    {
+     "name": "Bongol San Vicente",
+     "psgc": "0603020009"
+    },
+    {
+     "name": "Bulad",
+     "psgc": "0603020010"
+    },
+    {
+     "name": "Buluangan",
+     "psgc": "0603020011"
+    },
+    {
+     "name": "Burgos-Gengos (Pob.)",
+     "psgc": "0603020012"
+    },
+    {
+     "name": "Cabasi",
+     "psgc": "0603020013"
+    },
+    {
+     "name": "Cabubugan",
+     "psgc": "0603020014"
+    },
+    {
+     "name": "Calampitao",
+     "psgc": "0603020015"
+    },
+    {
+     "name": "Camangahan",
+     "psgc": "0603020016"
+    },
+    {
+     "name": "Generosa-Cristobal Colon (Pob.)",
+     "psgc": "0603020017"
+    },
+    {
+     "name": "Gerona-Gimeno (Pob.)",
+     "psgc": "0603020018"
+    },
+    {
+     "name": "Girado-Magsaysay (Pob.)",
+     "psgc": "0603020019"
+    },
+    {
+     "name": "Gotera (Pob.)",
+     "psgc": "0603020020"
+    },
+    {
+     "name": "Igcocolo",
+     "psgc": "0603020021"
+    },
+    {
+     "name": "Iyasan",
+     "psgc": "0603020032"
+    },
+    {
+     "name": "Libo-on Gonzales (Pob.)",
+     "psgc": "0603020022"
+    },
+    {
+     "name": "Lubacan",
+     "psgc": "0603020023"
+    },
+    {
+     "name": "Nahapay",
+     "psgc": "0603020024"
+    },
+    {
+     "name": "Nalundan",
+     "psgc": "0603020025"
+    },
+    {
+     "name": "Nanga",
+     "psgc": "0603020026"
+    },
+    {
+     "name": "Nito-an Lupsag",
+     "psgc": "0603020027"
+    },
+    {
+     "name": "Particion",
+     "psgc": "0603020028"
+    },
+    {
+     "name": "Pescadores (Pob.)",
+     "psgc": "0603020029"
+    },
+    {
+     "name": "Rizal-Tuguisan (Pob.)",
+     "psgc": "0603020030"
+    },
+    {
+     "name": "Santa Rosa-Laguna",
+     "psgc": "0603020033"
+    },
+    {
+     "name": "Sipitan-Badiang",
+     "psgc": "0603020031"
+    },
+    {
+     "name": "Torreblanca-Blumentritt (Pob.)",
+     "psgc": "0603020007"
+    }
+   ]
+  },
+  {
+   "name": "Igbaras",
+   "topic": "ileco1_igbaras",
+   "psgc": "0603021000",
+   "barangays": [
+    {
+     "name": "Alameda",
+     "psgc": "0603021001"
+    },
+    {
+     "name": "Amorogtong",
+     "psgc": "0603021002"
+    },
+    {
+     "name": "Anilawan",
+     "psgc": "0603021003"
+    },
+    {
+     "name": "Bagacay",
+     "psgc": "0603021004"
+    },
+    {
+     "name": "Bagacayan",
+     "psgc": "0603021005"
+    },
+    {
+     "name": "Bagay",
+     "psgc": "0603021006"
+    },
+    {
+     "name": "Balibagan",
+     "psgc": "0603021007"
+    },
+    {
+     "name": "Barangay 1 Poblacion",
+     "psgc": "0603021033"
+    },
+    {
+     "name": "Barangay 2 Poblacion",
+     "psgc": "0603021034"
+    },
+    {
+     "name": "Barangay 3 Poblacion",
+     "psgc": "0603021035"
+    },
+    {
+     "name": "Barangay 4 Poblacion",
+     "psgc": "0603021036"
+    },
+    {
+     "name": "Barangay 5 Poblacion",
+     "psgc": "0603021037"
+    },
+    {
+     "name": "Barangay 6 Poblacion",
+     "psgc": "0603021038"
+    },
+    {
+     "name": "Barasan",
+     "psgc": "0603021008"
+    },
+    {
+     "name": "Binanua-an",
+     "psgc": "0603021009"
+    },
+    {
+     "name": "Boclod",
+     "psgc": "0603021010"
+    },
+    {
+     "name": "Buenavista",
+     "psgc": "0603021011"
+    },
+    {
+     "name": "Buga",
+     "psgc": "0603021012"
+    },
+    {
+     "name": "Bugnay",
+     "psgc": "0603021013"
+    },
+    {
+     "name": "Calampitao",
+     "psgc": "0603021014"
+    },
+    {
+     "name": "Cale",
+     "psgc": "0603021015"
+    },
+    {
+     "name": "Catiringan",
+     "psgc": "0603021017"
+    },
+    {
+     "name": "Corucuan",
+     "psgc": "0603021016"
+    },
+    {
+     "name": "Igcabugao",
+     "psgc": "0603021018"
+    },
+    {
+     "name": "Igpigus",
+     "psgc": "0603021019"
+    },
+    {
+     "name": "Igtalongon",
+     "psgc": "0603021020"
+    },
+    {
+     "name": "Indaluyon",
+     "psgc": "0603021021"
+    },
+    {
+     "name": "Jovellar",
+     "psgc": "0603021022"
+    },
+    {
+     "name": "Kinagdan",
+     "psgc": "0603021023"
+    },
+    {
+     "name": "Lab-on",
+     "psgc": "0603021024"
+    },
+    {
+     "name": "Lacay Dol-Dol",
+     "psgc": "0603021025"
+    },
+    {
+     "name": "Lumangan",
+     "psgc": "0603021026"
+    },
+    {
+     "name": "Lutungan",
+     "psgc": "0603021027"
+    },
+    {
+     "name": "Mantangon",
+     "psgc": "0603021028"
+    },
+    {
+     "name": "Mulangan",
+     "psgc": "0603021029"
+    },
+    {
+     "name": "Pasong",
+     "psgc": "0603021030"
+    },
+    {
+     "name": "Passi",
+     "psgc": "0603021031"
+    },
+    {
+     "name": "Pinaopawan",
+     "psgc": "0603021032"
+    },
+    {
+     "name": "Riro-an",
+     "psgc": "0603021039"
+    },
+    {
+     "name": "San Ambrosio",
+     "psgc": "0603021040"
+    },
+    {
+     "name": "Santa Barbara",
+     "psgc": "0603021041"
+    },
+    {
+     "name": "Signe",
+     "psgc": "0603021042"
+    },
+    {
+     "name": "Tabiac",
+     "psgc": "0603021043"
+    },
+    {
+     "name": "Talayatay",
+     "psgc": "0603021044"
+    },
+    {
+     "name": "Taytay",
+     "psgc": "0603021045"
+    },
+    {
+     "name": "Tigbanaba",
+     "psgc": "0603021046"
+    }
+   ]
+  },
+  {
+   "name": "Leon",
+   "topic": "ileco1_leon",
+   "psgc": "0603028000",
+   "barangays": [
+    {
+     "name": "Agboy Norte",
+     "psgc": "0603028001"
+    },
+    {
+     "name": "Agboy Sur",
+     "psgc": "0603028002"
+    },
+    {
+     "name": "Agta",
+     "psgc": "0603028003"
+    },
+    {
+     "name": "Ambulong",
+     "psgc": "0603028004"
+    },
+    {
+     "name": "Anonang",
+     "psgc": "0603028005"
+    },
+    {
+     "name": "Apian",
+     "psgc": "0603028006"
+    },
+    {
+     "name": "Avanzada",
+     "psgc": "0603028007"
+    },
+    {
+     "name": "Awis",
+     "psgc": "0603028008"
+    },
+    {
+     "name": "Ayabang",
+     "psgc": "0603028009"
+    },
+    {
+     "name": "Ayubo",
+     "psgc": "0603028010"
+    },
+    {
+     "name": "Bacolod",
+     "psgc": "0603028011"
+    },
+    {
+     "name": "Baje",
+     "psgc": "0603028012"
+    },
+    {
+     "name": "Banagan",
+     "psgc": "0603028013"
+    },
+    {
+     "name": "Barangbang",
+     "psgc": "0603028014"
+    },
+    {
+     "name": "Barasan",
+     "psgc": "0603028015"
+    },
+    {
+     "name": "Bayag Norte",
+     "psgc": "0603028016"
+    },
+    {
+     "name": "Bayag Sur",
+     "psgc": "0603028017"
+    },
+    {
+     "name": "Binolbog",
+     "psgc": "0603028018"
+    },
+    {
+     "name": "Biri Norte",
+     "psgc": "0603028019"
+    },
+    {
+     "name": "Biri Sur",
+     "psgc": "0603028020"
+    },
+    {
+     "name": "Bobon",
+     "psgc": "0603028021"
+    },
+    {
+     "name": "Bucari",
+     "psgc": "0603028022"
+    },
+    {
+     "name": "Buenavista",
+     "psgc": "0603028023"
+    },
+    {
+     "name": "Buga",
+     "psgc": "0603028024"
+    },
+    {
+     "name": "Bulad",
+     "psgc": "0603028025"
+    },
+    {
+     "name": "Bulwang",
+     "psgc": "0603028026"
+    },
+    {
+     "name": "Cabolo-an",
+     "psgc": "0603028027"
+    },
+    {
+     "name": "Cabunga-an",
+     "psgc": "0603028028"
+    },
+    {
+     "name": "Cabutongan",
+     "psgc": "0603028029"
+    },
+    {
+     "name": "Cagay",
+     "psgc": "0603028030"
+    },
+    {
+     "name": "Camandag",
+     "psgc": "0603028031"
+    },
+    {
+     "name": "Camando",
+     "psgc": "0603028032"
+    },
+    {
+     "name": "Cananaman",
+     "psgc": "0603028033"
+    },
+    {
+     "name": "Capt. Fernando",
+     "psgc": "0603028034"
+    },
+    {
+     "name": "Carara-an",
+     "psgc": "0603028035"
+    },
+    {
+     "name": "Carolina",
+     "psgc": "0603028036"
+    },
+    {
+     "name": "Cawilihan",
+     "psgc": "0603028037"
+    },
+    {
+     "name": "Coyugan Norte",
+     "psgc": "0603028038"
+    },
+    {
+     "name": "Coyugan Sur",
+     "psgc": "0603028039"
+    },
+    {
+     "name": "Danao",
+     "psgc": "0603028040"
+    },
+    {
+     "name": "Dorog",
+     "psgc": "0603028041"
+    },
+    {
+     "name": "Dusacan",
+     "psgc": "0603028042"
+    },
+    {
+     "name": "Gines",
+     "psgc": "0603028043"
+    },
+    {
+     "name": "Gumboc",
+     "psgc": "0603028044"
+    },
+    {
+     "name": "Igcadios",
+     "psgc": "0603028045"
+    },
+    {
+     "name": "Ingay",
+     "psgc": "0603028046"
+    },
+    {
+     "name": "Isian Norte",
+     "psgc": "0603028047"
+    },
+    {
+     "name": "Isian Victoria",
+     "psgc": "0603028048"
+    },
+    {
+     "name": "Jamog Gines",
+     "psgc": "0603028049"
+    },
+    {
+     "name": "Lampaya",
+     "psgc": "0603028054"
+    },
+    {
+     "name": "Lanag",
+     "psgc": "0603028050"
+    },
+    {
+     "name": "Lang-og",
+     "psgc": "0603028051"
+    },
+    {
+     "name": "Ligtos",
+     "psgc": "0603028052"
+    },
+    {
+     "name": "Lonoc",
+     "psgc": "0603028053"
+    },
+    {
+     "name": "Magcapay",
+     "psgc": "0603028055"
+    },
+    {
+     "name": "Maliao",
+     "psgc": "0603028056"
+    },
+    {
+     "name": "Malublub",
+     "psgc": "0603028057"
+    },
+    {
+     "name": "Manampunay",
+     "psgc": "0603028058"
+    },
+    {
+     "name": "Marirong",
+     "psgc": "0603028059"
+    },
+    {
+     "name": "Mina",
+     "psgc": "0603028060"
+    },
+    {
+     "name": "Mocol",
+     "psgc": "0603028061"
+    },
+    {
+     "name": "Nagbangi",
+     "psgc": "0603028062"
+    },
+    {
+     "name": "Nalbang",
+     "psgc": "0603028063"
+    },
+    {
+     "name": "Odong-odong",
+     "psgc": "0603028064"
+    },
+    {
+     "name": "Oluangan",
+     "psgc": "0603028065"
+    },
+    {
+     "name": "Omambong",
+     "psgc": "0603028066"
+    },
+    {
+     "name": "Paga",
+     "psgc": "0603028072"
+    },
+    {
+     "name": "Pandan",
+     "psgc": "0603028068"
+    },
+    {
+     "name": "Panginman",
+     "psgc": "0603028069"
+    },
+    {
+     "name": "Paoy",
+     "psgc": "0603028067"
+    },
+    {
+     "name": "Pepe",
+     "psgc": "0603028070"
+    },
+    {
+     "name": "Poblacion",
+     "psgc": "0603028071"
+    },
+    {
+     "name": "Salngan",
+     "psgc": "0603028073"
+    },
+    {
+     "name": "Samlague",
+     "psgc": "0603028074"
+    },
+    {
+     "name": "Siol Norte",
+     "psgc": "0603028075"
+    },
+    {
+     "name": "Siol Sur",
+     "psgc": "0603028076"
+    },
+    {
+     "name": "Tacuyong Norte",
+     "psgc": "0603028077"
+    },
+    {
+     "name": "Tacuyong Sur",
+     "psgc": "0603028078"
+    },
+    {
+     "name": "Tagsing",
+     "psgc": "0603028079"
+    },
+    {
+     "name": "Talacuan",
+     "psgc": "0603028080"
+    },
+    {
+     "name": "Ticuan",
+     "psgc": "0603028081"
+    },
+    {
+     "name": "Tina-an Norte",
+     "psgc": "0603028082"
+    },
+    {
+     "name": "Tina-an Sur",
+     "psgc": "0603028083"
+    },
+    {
+     "name": "Tu-og",
+     "psgc": "0603028085"
+    },
+    {
+     "name": "Tunguan",
+     "psgc": "0603028084"
+    }
+   ]
+  },
+  {
+   "name": "Maasin",
+   "topic": "ileco1_maasin",
+   "psgc": "0603029000",
+   "barangays": [
+    {
+     "name": "Abay",
+     "psgc": "0603029001"
+    },
+    {
+     "name": "Abilay",
+     "psgc": "0603029002"
+    },
+    {
+     "name": "AGROCEL Pob.",
+     "psgc": "0603029004",
+     "aliases": [
+      "Aguinaldo-Roxas--Celso Mayor"
+     ]
+    },
+    {
+     "name": "Amerang",
+     "psgc": "0603029005"
+    },
+    {
+     "name": "Bagacay East",
+     "psgc": "0603029006"
+    },
+    {
+     "name": "Bagacay West",
+     "psgc": "0603029007"
+    },
+    {
+     "name": "Bolo",
+     "psgc": "0603029009"
+    },
+    {
+     "name": "Bug-ot",
+     "psgc": "0603029008"
+    },
+    {
+     "name": "Bulay",
+     "psgc": "0603029010"
+    },
+    {
+     "name": "Buntalan",
+     "psgc": "0603029011"
+    },
+    {
+     "name": "Burak",
+     "psgc": "0603029012"
+    },
+    {
+     "name": "Cabangcalan",
+     "psgc": "0603029013"
+    },
+    {
+     "name": "Cabatac",
+     "psgc": "0603029014"
+    },
+    {
+     "name": "Caigon",
+     "psgc": "0603029015"
+    },
+    {
+     "name": "Cananghan",
+     "psgc": "0603029016"
+    },
+    {
+     "name": "Canawili",
+     "psgc": "0603029017"
+    },
+    {
+     "name": "Dagami",
+     "psgc": "0603029020"
+    },
+    {
+     "name": "Daja",
+     "psgc": "0603029021"
+    },
+    {
+     "name": "Dalusan",
+     "psgc": "0603029022"
+    },
+    {
+     "name": "DELCAR Pob.",
+     "psgc": "0603029023",
+     "aliases": [
+      "Delgado-Cartagena"
+     ]
+    },
+    {
+     "name": "Inabasan",
+     "psgc": "0603029025"
+    },
+    {
+     "name": "Layog",
+     "psgc": "0603029026"
+    },
+    {
+     "name": "Linab",
+     "psgc": "0603029029"
+    },
+    {
+     "name": "Liñagan Calsada",
+     "psgc": "0603029027"
+    },
+    {
+     "name": "Liñagan Tacas",
+     "psgc": "0603029028"
+    },
+    {
+     "name": "Magsaysay",
+     "psgc": "0603029031"
+    },
+    {
+     "name": "Mandog",
+     "psgc": "0603029032"
+    },
+    {
+     "name": "MARI Pob.",
+     "psgc": "0603029030",
+     "aliases": [
+      "Mabini-Rizal"
+     ]
+    },
+    {
+     "name": "Miapa",
+     "psgc": "0603029033"
+    },
+    {
+     "name": "Nagba",
+     "psgc": "0603029034"
+    },
+    {
+     "name": "Nasaka",
+     "psgc": "0603029035"
+    },
+    {
+     "name": "Naslo-Bucao",
+     "psgc": "0603029036"
+    },
+    {
+     "name": "Nasuli",
+     "psgc": "0603029037"
+    },
+    {
+     "name": "Panalian",
+     "psgc": "0603029038"
+    },
+    {
+     "name": "Piandaan East",
+     "psgc": "0603029039"
+    },
+    {
+     "name": "Piandaan West",
+     "psgc": "0603029040"
+    },
+    {
+     "name": "Pispis",
+     "psgc": "0603029041"
+    },
+    {
+     "name": "Punong",
+     "psgc": "0603029042"
+    },
+    {
+     "name": "Santa Rita",
+     "psgc": "0603029046"
+    },
+    {
+     "name": "Sinubsuban",
+     "psgc": "0603029044"
+    },
+    {
+     "name": "Siwalo",
+     "psgc": "0603029045"
+    },
+    {
+     "name": "Subog",
+     "psgc": "0603029047"
+    },
+    {
+     "name": "THTP Pob.",
+     "psgc": "0603029048",
+     "aliases": [
+      "Taft-Thompson--Hughes-del Pilar"
+     ]
+    },
+    {
+     "name": "Tigbauan",
+     "psgc": "0603029050"
+    },
+    {
+     "name": "Trangka",
+     "psgc": "0603029051"
+    },
+    {
+     "name": "Tubang",
+     "psgc": "0603029052"
+    },
+    {
+     "name": "Tulahong",
+     "psgc": "0603029053"
+    },
+    {
+     "name": "Tuy-an East",
+     "psgc": "0603029054"
+    },
+    {
+     "name": "Tuy-an West",
+     "psgc": "0603029055"
+    },
+    {
+     "name": "Ubian",
+     "psgc": "0603029056"
+    }
+   ]
+  },
+  {
+   "name": "Miagao",
+   "topic": "ileco1_miagao",
+   "psgc": "0603030000",
+   "barangays": [
+    {
+     "name": "Agdum",
+     "psgc": "0603030001"
+    },
+    {
+     "name": "Aguiauan",
+     "psgc": "0603030002"
+    },
+    {
+     "name": "Alimodias",
+     "psgc": "0603030003"
+    },
+    {
+     "name": "Awang",
+     "psgc": "0603030004"
+    },
+    {
+     "name": "Bacauan",
+     "psgc": "0603030006"
+    },
+    {
+     "name": "Bacolod",
+     "psgc": "0603030007"
+    },
+    {
+     "name": "Bagumbayan",
+     "psgc": "0603030008"
+    },
+    {
+     "name": "Banbanan",
+     "psgc": "0603030009"
+    },
+    {
+     "name": "Banga",
+     "psgc": "0603030010"
+    },
+    {
+     "name": "Bangladan",
+     "psgc": "0603030011"
+    },
+    {
+     "name": "Banuyao",
+     "psgc": "0603030012"
+    },
+    {
+     "name": "Baraclayan",
+     "psgc": "0603030013"
+    },
+    {
+     "name": "Bariri",
+     "psgc": "0603030014"
+    },
+    {
+     "name": "Baybay Norte (Pob.)",
+     "psgc": "0603030015"
+    },
+    {
+     "name": "Baybay Sur (Pob.)",
+     "psgc": "0603030016"
+    },
+    {
+     "name": "Belen",
+     "psgc": "0603030017"
+    },
+    {
+     "name": "Bolho (Pob.)",
+     "psgc": "0603030018"
+    },
+    {
+     "name": "Bolocaue",
+     "psgc": "0603030019"
+    },
+    {
+     "name": "Buenavista Norte",
+     "psgc": "0603030020"
+    },
+    {
+     "name": "Buenavista Sur",
+     "psgc": "0603030021"
+    },
+    {
+     "name": "Bugtong Lumangan",
+     "psgc": "0603030022"
+    },
+    {
+     "name": "Bugtong Naulid",
+     "psgc": "0603030023"
+    },
+    {
+     "name": "Cabalaunan",
+     "psgc": "0603030024"
+    },
+    {
+     "name": "Cabangcalan",
+     "psgc": "0603030025"
+    },
+    {
+     "name": "Cabunotan",
+     "psgc": "0603030026"
+    },
+    {
+     "name": "Cadoldolan",
+     "psgc": "0603030027"
+    },
+    {
+     "name": "Cagbang",
+     "psgc": "0603030028"
+    },
+    {
+     "name": "Caitib",
+     "psgc": "0603030029"
+    },
+    {
+     "name": "Calagtangan",
+     "psgc": "0603030030"
+    },
+    {
+     "name": "Calampitao",
+     "psgc": "0603030031"
+    },
+    {
+     "name": "Cavite",
+     "psgc": "0603030032"
+    },
+    {
+     "name": "Cawayanan",
+     "psgc": "0603030033"
+    },
+    {
+     "name": "Cubay",
+     "psgc": "0603030034"
+    },
+    {
+     "name": "Cubay Ubos",
+     "psgc": "0603030035"
+    },
+    {
+     "name": "Dalije",
+     "psgc": "0603030036"
+    },
+    {
+     "name": "Damilisan",
+     "psgc": "0603030037"
+    },
+    {
+     "name": "Dawog",
+     "psgc": "0603030038"
+    },
+    {
+     "name": "Diday",
+     "psgc": "0603030039"
+    },
+    {
+     "name": "Dingle",
+     "psgc": "0603030040"
+    },
+    {
+     "name": "Durog",
+     "psgc": "0603030041"
+    },
+    {
+     "name": "Frantilla",
+     "psgc": "0603030042"
+    },
+    {
+     "name": "Fundacion",
+     "psgc": "0603030043"
+    },
+    {
+     "name": "Gines",
+     "psgc": "0603030044"
+    },
+    {
+     "name": "Guibongan",
+     "psgc": "0603030045"
+    },
+    {
+     "name": "Igbita",
+     "psgc": "0603030046"
+    },
+    {
+     "name": "Igbugo",
+     "psgc": "0603030047"
+    },
+    {
+     "name": "Igcabidio",
+     "psgc": "0603030048"
+    },
+    {
+     "name": "Igcabito-on",
+     "psgc": "0603030050"
+    },
+    {
+     "name": "Igcatambor",
+     "psgc": "0603030051"
+    },
+    {
+     "name": "Igdalaquit",
+     "psgc": "0603030052"
+    },
+    {
+     "name": "Igdulaca",
+     "psgc": "0603030053"
+    },
+    {
+     "name": "Igpajo",
+     "psgc": "0603030054"
+    },
+    {
+     "name": "Igpandan",
+     "psgc": "0603030055"
+    },
+    {
+     "name": "Igpuro",
+     "psgc": "0603030056"
+    },
+    {
+     "name": "Igpuro-Bariri",
+     "psgc": "0603030057"
+    },
+    {
+     "name": "Igsoligue",
+     "psgc": "0603030058"
+    },
+    {
+     "name": "Igtuba",
+     "psgc": "0603030059"
+    },
+    {
+     "name": "Ilog-ilog",
+     "psgc": "0603030060"
+    },
+    {
+     "name": "Indag-an",
+     "psgc": "0603030061"
+    },
+    {
+     "name": "Kirayan Norte",
+     "psgc": "0603030062"
+    },
+    {
+     "name": "Kirayan Sur",
+     "psgc": "0603030063"
+    },
+    {
+     "name": "Kirayan Tacas",
+     "psgc": "0603030064"
+    },
+    {
+     "name": "La Consolacion",
+     "psgc": "0603030065"
+    },
+    {
+     "name": "Lacadon",
+     "psgc": "0603030066"
+    },
+    {
+     "name": "Lanutan",
+     "psgc": "0603030067"
+    },
+    {
+     "name": "Lumangan",
+     "psgc": "0603030068"
+    },
+    {
+     "name": "Mabayan",
+     "psgc": "0603030069"
+    },
+    {
+     "name": "Maduyo",
+     "psgc": "0603030070"
+    },
+    {
+     "name": "Malagyan",
+     "psgc": "0603030071"
+    },
+    {
+     "name": "Mambatad",
+     "psgc": "0603030072"
+    },
+    {
+     "name": "Maninila",
+     "psgc": "0603030073"
+    },
+    {
+     "name": "Maricolcol",
+     "psgc": "0603030074"
+    },
+    {
+     "name": "Maringyan",
+     "psgc": "0603030075"
+    },
+    {
+     "name": "Mat-y (Pob.)",
+     "psgc": "0603030076"
+    },
+    {
+     "name": "Matalngon",
+     "psgc": "0603030077"
+    },
+    {
+     "name": "Naclub",
+     "psgc": "0603030078"
+    },
+    {
+     "name": "Nam-o Norte",
+     "psgc": "0603030080"
+    },
+    {
+     "name": "Nam-o Sur",
+     "psgc": "0603030079"
+    },
+    {
+     "name": "Narat-an",
+     "psgc": "0603030082"
+    },
+    {
+     "name": "Narorogan",
+     "psgc": "0603030083"
+    },
+    {
+     "name": "Naulid",
+     "psgc": "0603030084"
+    },
+    {
+     "name": "Olango",
+     "psgc": "0603030085"
+    },
+    {
+     "name": "Ongyod",
+     "psgc": "0603030086"
+    },
+    {
+     "name": "Onop",
+     "psgc": "0603030087"
+    },
+    {
+     "name": "Oya-oy",
+     "psgc": "0603030005"
+    },
+    {
+     "name": "Oyungan",
+     "psgc": "0603030088"
+    },
+    {
+     "name": "Palaca",
+     "psgc": "0603030089"
+    },
+    {
+     "name": "Paro-on",
+     "psgc": "0603030090"
+    },
+    {
+     "name": "Potrido",
+     "psgc": "0603030091"
+    },
+    {
+     "name": "Pudpud",
+     "psgc": "0603030092"
+    },
+    {
+     "name": "Pungtod Monteclaro",
+     "psgc": "0603030093"
+    },
+    {
+     "name": "Pungtod Naulid",
+     "psgc": "0603030094"
+    },
+    {
+     "name": "Sag-on",
+     "psgc": "0603030095"
+    },
+    {
+     "name": "San Fernando",
+     "psgc": "0603030096"
+    },
+    {
+     "name": "San Jose",
+     "psgc": "0603030097"
+    },
+    {
+     "name": "San Rafael",
+     "psgc": "0603030098"
+    },
+    {
+     "name": "Sapa",
+     "psgc": "0603030099"
+    },
+    {
+     "name": "Saring",
+     "psgc": "0603030100"
+    },
+    {
+     "name": "Sibucao",
+     "psgc": "0603030101"
+    },
+    {
+     "name": "Taal",
+     "psgc": "0603030102"
+    },
+    {
+     "name": "Tabunacan",
+     "psgc": "0603030103"
+    },
+    {
+     "name": "Tacas (Pob.)",
+     "psgc": "0603030104"
+    },
+    {
+     "name": "Tambong",
+     "psgc": "0603030105"
+    },
+    {
+     "name": "Tan-agan",
+     "psgc": "0603030106"
+    },
+    {
+     "name": "Tatoy",
+     "psgc": "0603030107"
+    },
+    {
+     "name": "Ticdalan",
+     "psgc": "0603030108"
+    },
+    {
+     "name": "Tig-amaga",
+     "psgc": "0603030109"
+    },
+    {
+     "name": "Tig-Apog-Apog",
+     "psgc": "0603030110"
+    },
+    {
+     "name": "Tigbagacay",
+     "psgc": "0603030111"
+    },
+    {
+     "name": "Tiglawa",
+     "psgc": "0603030112"
+    },
+    {
+     "name": "Tigmalapad",
+     "psgc": "0603030113"
+    },
+    {
+     "name": "Tigmarabo",
+     "psgc": "0603030114"
+    },
+    {
+     "name": "To-og",
+     "psgc": "0603030115"
+    },
+    {
+     "name": "Tugura-ao",
+     "psgc": "0603030116"
+    },
+    {
+     "name": "Tumagboc",
+     "psgc": "0603030117"
+    },
+    {
+     "name": "Ubos Ilawod (Pob.)",
+     "psgc": "0603030118"
+    },
+    {
+     "name": "Ubos Ilaya (Pob.)",
+     "psgc": "0603030119"
+    },
+    {
+     "name": "Valencia",
+     "psgc": "0603030120"
+    },
+    {
+     "name": "Wayang",
+     "psgc": "0603030121"
+    }
+   ]
+  },
+  {
+   "name": "Oton",
+   "topic": "ileco1_oton",
+   "psgc": "0603034000",
+   "barangays": [
+    {
+     "name": "Abilay Norte",
+     "psgc": "0603034001"
+    },
+    {
+     "name": "Abilay Sur",
+     "psgc": "0603034002"
+    },
+    {
+     "name": "Alegre",
+     "psgc": "0603034003"
+    },
+    {
+     "name": "Batuan Ilaud",
+     "psgc": "0603034004"
+    },
+    {
+     "name": "Batuan Ilaya",
+     "psgc": "0603034005"
+    },
+    {
+     "name": "Bita Norte",
+     "psgc": "0603034006"
+    },
+    {
+     "name": "Bita Sur",
+     "psgc": "0603034007"
+    },
+    {
+     "name": "Botong",
+     "psgc": "0603034008"
+    },
+    {
+     "name": "Buray",
+     "psgc": "0603034009"
+    },
+    {
+     "name": "Cabanbanan",
+     "psgc": "0603034010"
+    },
+    {
+     "name": "Caboloan Norte",
+     "psgc": "0603034011"
+    },
+    {
+     "name": "Caboloan Sur",
+     "psgc": "0603034012"
+    },
+    {
+     "name": "Cadinglian",
+     "psgc": "0603034013"
+    },
+    {
+     "name": "Cagbang",
+     "psgc": "0603034014"
+    },
+    {
+     "name": "Calam-isan",
+     "psgc": "0603034015"
+    },
+    {
+     "name": "Galang",
+     "psgc": "0603034016"
+    },
+    {
+     "name": "Lambuyao",
+     "psgc": "0603034017"
+    },
+    {
+     "name": "Mambog",
+     "psgc": "0603034018"
+    },
+    {
+     "name": "Pakiad",
+     "psgc": "0603034019"
+    },
+    {
+     "name": "Poblacion East",
+     "psgc": "0603034020"
+    },
+    {
+     "name": "Poblacion North",
+     "psgc": "0603034021"
+    },
+    {
+     "name": "Poblacion South",
+     "psgc": "0603034022"
+    },
+    {
+     "name": "Poblacion West",
+     "psgc": "0603034023"
+    },
+    {
+     "name": "Polo Maestra Bita",
+     "psgc": "0603034024"
+    },
+    {
+     "name": "Rizal",
+     "psgc": "0603034025"
+    },
+    {
+     "name": "Salngan",
+     "psgc": "0603034026"
+    },
+    {
+     "name": "Sambaludan",
+     "psgc": "0603034027"
+    },
+    {
+     "name": "San Antonio",
+     "psgc": "0603034028"
+    },
+    {
+     "name": "San Nicolas",
+     "psgc": "0603034029"
+    },
+    {
+     "name": "Santa Clara",
+     "psgc": "0603034030"
+    },
+    {
+     "name": "Santa Monica",
+     "psgc": "0603034031"
+    },
+    {
+     "name": "Santa Rita",
+     "psgc": "0603034032"
+    },
+    {
+     "name": "Tagbac Norte",
+     "psgc": "0603034035"
+    },
+    {
+     "name": "Tagbac Sur",
+     "psgc": "0603034036"
+    },
+    {
+     "name": "Trapiche",
+     "psgc": "0603034037"
+    },
+    {
+     "name": "Tuburan",
+     "psgc": "0603034038"
+    },
+    {
+     "name": "Turog-Turog",
+     "psgc": "0603034039"
+    }
+   ]
+  },
+  {
+   "name": "San Joaquin",
+   "topic": "ileco1_san_joaquin",
+   "psgc": "0603040000",
+   "barangays": [
+    {
+     "name": "Amboyu-an",
+     "psgc": "0603040001"
+    },
+    {
+     "name": "Andres Bonifacio",
+     "psgc": "0603040002"
+    },
+    {
+     "name": "Antalon",
+     "psgc": "0603040003"
+    },
+    {
+     "name": "Bad-as",
+     "psgc": "0603040004"
+    },
+    {
+     "name": "Bagumbayan",
+     "psgc": "0603040005"
+    },
+    {
+     "name": "Balabago",
+     "psgc": "0603040006"
+    },
+    {
+     "name": "Baybay",
+     "psgc": "0603040007"
+    },
+    {
+     "name": "Bayunan",
+     "psgc": "0603040008",
+     "aliases": [
+      "Panday Oro"
+     ]
+    },
+    {
+     "name": "Bolbogan",
+     "psgc": "0603040010"
+    },
+    {
+     "name": "Bonga",
+     "psgc": "0603040088"
+    },
+    {
+     "name": "Bucaya",
+     "psgc": "0603040012"
+    },
+    {
+     "name": "Bulho",
+     "psgc": "0603040011"
+    },
+    {
+     "name": "Cadluman",
+     "psgc": "0603040013"
+    },
+    {
+     "name": "Cadoldolan",
+     "psgc": "0603040014"
+    },
+    {
+     "name": "Camaba-an",
+     "psgc": "0603040016"
+    },
+    {
+     "name": "Camia",
+     "psgc": "0603040015"
+    },
+    {
+     "name": "Cata-an",
+     "psgc": "0603040017"
+    },
+    {
+     "name": "Crossing Dapuyan",
+     "psgc": "0603040018"
+    },
+    {
+     "name": "Cubay",
+     "psgc": "0603040019"
+    },
+    {
+     "name": "Cumarascas",
+     "psgc": "0603040020"
+    },
+    {
+     "name": "Dacdacanan",
+     "psgc": "0603040021"
+    },
+    {
+     "name": "Danawan",
+     "psgc": "0603040022"
+    },
+    {
+     "name": "Doldol",
+     "psgc": "0603040024"
+    },
+    {
+     "name": "Dongoc",
+     "psgc": "0603040025"
+    },
+    {
+     "name": "Escalantera",
+     "psgc": "0603040026"
+    },
+    {
+     "name": "Ginot-an",
+     "psgc": "0603040027"
+    },
+    {
+     "name": "Guibongan Bayunan",
+     "psgc": "0603040089"
+    },
+    {
+     "name": "Huna",
+     "psgc": "0603040029"
+    },
+    {
+     "name": "Igbaje",
+     "psgc": "0603040030"
+    },
+    {
+     "name": "Igbangcal",
+     "psgc": "0603040031"
+    },
+    {
+     "name": "Igbinangon",
+     "psgc": "0603040032"
+    },
+    {
+     "name": "Igburi",
+     "psgc": "0603040033"
+    },
+    {
+     "name": "Igcabutong",
+     "psgc": "0603040034"
+    },
+    {
+     "name": "Igcadlum",
+     "psgc": "0603040035"
+    },
+    {
+     "name": "Igcaphang",
+     "psgc": "0603040036"
+    },
+    {
+     "name": "Igcaratong",
+     "psgc": "0603040037"
+    },
+    {
+     "name": "Igcondao",
+     "psgc": "0603040038"
+    },
+    {
+     "name": "Igcores",
+     "psgc": "0603040039"
+    },
+    {
+     "name": "Igdagmay",
+     "psgc": "0603040040"
+    },
+    {
+     "name": "Igdomingding",
+     "psgc": "0603040041"
+    },
+    {
+     "name": "Iglilico",
+     "psgc": "0603040042"
+    },
+    {
+     "name": "Igpayong",
+     "psgc": "0603040043"
+    },
+    {
+     "name": "Jawod",
+     "psgc": "0603040044"
+    },
+    {
+     "name": "Langca",
+     "psgc": "0603040045"
+    },
+    {
+     "name": "Languanan",
+     "psgc": "0603040046"
+    },
+    {
+     "name": "Lawigan",
+     "psgc": "0603040047"
+    },
+    {
+     "name": "Lomboy",
+     "psgc": "0603040048"
+    },
+    {
+     "name": "Lomboyan",
+     "psgc": "0603040078",
+     "aliases": [
+      "Santa Ana"
+     ]
+    },
+    {
+     "name": "Lopez Vito",
+     "psgc": "0603040049"
+    },
+    {
+     "name": "Mabini Norte",
+     "psgc": "0603040050"
+    },
+    {
+     "name": "Mabini Sur",
+     "psgc": "0603040051"
+    },
+    {
+     "name": "Manhara",
+     "psgc": "0603040053"
+    },
+    {
+     "name": "Maninila",
+     "psgc": "0603040054"
+    },
+    {
+     "name": "Masagud",
+     "psgc": "0603040055"
+    },
+    {
+     "name": "Matambog",
+     "psgc": "0603040056"
+    },
+    {
+     "name": "Mayunoc",
+     "psgc": "0603040057"
+    },
+    {
+     "name": "Montinola",
+     "psgc": "0603040058"
+    },
+    {
+     "name": "Nadsadan",
+     "psgc": "0603040060"
+    },
+    {
+     "name": "Nagquirisan",
+     "psgc": "0603040059"
+    },
+    {
+     "name": "Nagsipit",
+     "psgc": "0603040061"
+    },
+    {
+     "name": "New Gumawan",
+     "psgc": "0603040062"
+    },
+    {
+     "name": "Panatan",
+     "psgc": "0603040063"
+    },
+    {
+     "name": "Pitogo",
+     "psgc": "0603040064"
+    },
+    {
+     "name": "Purok 1 (Pob.)",
+     "psgc": "0603040065"
+    },
+    {
+     "name": "Purok 2 (Pob.)",
+     "psgc": "0603040066"
+    },
+    {
+     "name": "Purok 3 (Pob.)",
+     "psgc": "0603040067"
+    },
+    {
+     "name": "Purok 4 (Pob.)",
+     "psgc": "0603040068"
+    },
+    {
+     "name": "Purok 5 (Pob.)",
+     "psgc": "0603040069"
+    },
+    {
+     "name": "Qui-anan",
+     "psgc": "0603040070"
+    },
+    {
+     "name": "Roma",
+     "psgc": "0603040071"
+    },
+    {
+     "name": "San Luis",
+     "psgc": "0603040072"
+    },
+    {
+     "name": "San Mateo Norte",
+     "psgc": "0603040073"
+    },
+    {
+     "name": "San Mateo Sur",
+     "psgc": "0603040074"
+    },
+    {
+     "name": "Santa Rita",
+     "psgc": "0603040079"
+    },
+    {
+     "name": "Santiago",
+     "psgc": "0603040075"
+    },
+    {
+     "name": "Sinogbuhan",
+     "psgc": "0603040076"
+    },
+    {
+     "name": "Siwaragan",
+     "psgc": "0603040077"
+    },
+    {
+     "name": "Talagutac",
+     "psgc": "0603040080"
+    },
+    {
+     "name": "Tapikan",
+     "psgc": "0603040081"
+    },
+    {
+     "name": "Taslan",
+     "psgc": "0603040082"
+    },
+    {
+     "name": "Tiglawa",
+     "psgc": "0603040083"
+    },
+    {
+     "name": "Tiolas",
+     "psgc": "0603040084"
+    },
+    {
+     "name": "To-og",
+     "psgc": "0603040085"
+    },
+    {
+     "name": "Torocadan",
+     "psgc": "0603040086"
+    },
+    {
+     "name": "Ulay",
+     "psgc": "0603040087"
+    }
+   ]
+  },
+  {
+   "name": "San Miguel",
+   "topic": "ileco1_san_miguel",
+   "psgc": "0603041000",
+   "barangays": [
+    {
+     "name": "Bgy. 1 Pob.",
+     "psgc": "0603041001",
+     "aliases": [
+      "Roxas St."
+     ]
+    },
+    {
+     "name": "Bgy. 2 Pob.",
+     "psgc": "0603041009",
+     "aliases": [
+      "Savilla Sto. Rosario"
+     ]
+    },
+    {
+     "name": "Bgy. 3 Pob.",
+     "psgc": "0603041010",
+     "aliases": [
+      "A.S.Suarez St. Zone 1"
+     ]
+    },
+    {
+     "name": "Bgy. 4 Pob.",
+     "psgc": "0603041011",
+     "aliases": [
+      "A.S.Suarez East"
+     ]
+    },
+    {
+     "name": "Bgy. 5 Pob.",
+     "psgc": "0603041012",
+     "aliases": [
+      "Santiago St.North"
+     ]
+    },
+    {
+     "name": "Bgy. 6 Pob.",
+     "psgc": "0603041013",
+     "aliases": [
+      "Santiago St.South"
+     ]
+    },
+    {
+     "name": "Bgy. 7 Pob.",
+     "psgc": "0603041014",
+     "aliases": [
+      "San Roque St.South"
+     ]
+    },
+    {
+     "name": "Bgy. 8 Pob.",
+     "psgc": "0603041015",
+     "aliases": [
+      "Montano - San Roque"
+     ]
+    },
+    {
+     "name": "Bgy. 9 Pob.",
+     "psgc": "0603041016",
+     "aliases": [
+      "Salazar San Jose"
+     ]
+    },
+    {
+     "name": "Bgy. 10",
+     "psgc": "0603041002",
+     "aliases": [
+      "Pob. R.V.Sanchez St. South"
+     ]
+    },
+    {
+     "name": "Bgy. 11 Pob.",
+     "psgc": "0603041003",
+     "aliases": [
+      "R.V.Sanchez St. North"
+     ]
+    },
+    {
+     "name": "Bgy. 12 Pob.",
+     "psgc": "0603041004",
+     "aliases": [
+      "Sales Malaga Saliedo"
+     ]
+    },
+    {
+     "name": "Bgy. 13 Pob.",
+     "psgc": "0603041005",
+     "aliases": [
+      "Sta.Rita-Saclauso St."
+     ]
+    },
+    {
+     "name": "Bgy. 14 Pob.",
+     "psgc": "0603041006",
+     "aliases": [
+      "San Miguel North"
+     ]
+    },
+    {
+     "name": "Bgy. 15 Pob.",
+     "psgc": "0603041007",
+     "aliases": [
+      "San Miguel South"
+     ]
+    },
+    {
+     "name": "Bgy. 16 Pob.",
+     "psgc": "0603041008",
+     "aliases": [
+      "San Agustin St."
+     ]
+    },
+    {
+     "name": "Consolacion",
+     "psgc": "0603041017"
+    },
+    {
+     "name": "Igtambo",
+     "psgc": "0603041018"
+    },
+    {
+     "name": "San Antonio",
+     "psgc": "0603041019"
+    },
+    {
+     "name": "San Jose",
+     "psgc": "0603041020"
+    },
+    {
+     "name": "Santa Cruz",
+     "psgc": "0603041021"
+    },
+    {
+     "name": "Santa Teresa",
+     "psgc": "0603041022"
+    },
+    {
+     "name": "Santo Angel",
+     "psgc": "0603041023"
+    },
+    {
+     "name": "Santo Niño",
+     "psgc": "0603041024"
+    }
+   ]
+  },
+  {
+   "name": "Tigbauan",
+   "topic": "ileco1_tigbauan",
+   "psgc": "0603045000",
+   "barangays": [
+    {
+     "name": "Alupidian",
+     "psgc": "0603045001"
+    },
+    {
+     "name": "Atabayan",
+     "psgc": "0603045002"
+    },
+    {
+     "name": "Bagacay",
+     "psgc": "0603045003"
+    },
+    {
+     "name": "Baguingin",
+     "psgc": "0603045004"
+    },
+    {
+     "name": "Bagumbayan",
+     "psgc": "0603045005"
+    },
+    {
+     "name": "Bangkal",
+     "psgc": "0603045006"
+    },
+    {
+     "name": "Bantud",
+     "psgc": "0603045007"
+    },
+    {
+     "name": "Barangay 1 (Pob.)",
+     "psgc": "0603045008"
+    },
+    {
+     "name": "Barangay 2 (Pob.)",
+     "psgc": "0603045009"
+    },
+    {
+     "name": "Barangay 3 (Pob.)",
+     "psgc": "0603045010"
+    },
+    {
+     "name": "Barangay 4 (Pob.)",
+     "psgc": "0603045011"
+    },
+    {
+     "name": "Barangay 5 (Pob.)",
+     "psgc": "0603045012"
+    },
+    {
+     "name": "Barangay 6 (Pob.)",
+     "psgc": "0603045013"
+    },
+    {
+     "name": "Barangay 7 (Pob.)",
+     "psgc": "0603045014"
+    },
+    {
+     "name": "Barangay 8 (Pob.)",
+     "psgc": "0603045015"
+    },
+    {
+     "name": "Barangay 9 (Pob.)",
+     "psgc": "0603045016"
+    },
+    {
+     "name": "Barosong",
+     "psgc": "0603045017"
+    },
+    {
+     "name": "Barroc",
+     "psgc": "0603045018"
+    },
+    {
+     "name": "Bayuco",
+     "psgc": "0603045019"
+    },
+    {
+     "name": "Binaliuan Mayor",
+     "psgc": "0603045020"
+    },
+    {
+     "name": "Binaliuan Menor",
+     "psgc": "0603045021"
+    },
+    {
+     "name": "Bitas",
+     "psgc": "0603045022"
+    },
+    {
+     "name": "Buenavista",
+     "psgc": "0603045023"
+    },
+    {
+     "name": "Bugasongan",
+     "psgc": "0603045024"
+    },
+    {
+     "name": "Buyu-an",
+     "psgc": "0603045025"
+    },
+    {
+     "name": "Canabuan",
+     "psgc": "0603045026"
+    },
+    {
+     "name": "Cansilayan",
+     "psgc": "0603045027"
+    },
+    {
+     "name": "Cordova Norte",
+     "psgc": "0603045028"
+    },
+    {
+     "name": "Cordova Sur",
+     "psgc": "0603045029"
+    },
+    {
+     "name": "Danao",
+     "psgc": "0603045030"
+    },
+    {
+     "name": "Dapdap",
+     "psgc": "0603045031"
+    },
+    {
+     "name": "Dorong-an",
+     "psgc": "0603045032"
+    },
+    {
+     "name": "Guisian",
+     "psgc": "0603045033"
+    },
+    {
+     "name": "Isauan",
+     "psgc": "0603045034"
+    },
+    {
+     "name": "Isian",
+     "psgc": "0603045035"
+    },
+    {
+     "name": "Jamog",
+     "psgc": "0603045036"
+    },
+    {
+     "name": "Lanag",
+     "psgc": "0603045037"
+    },
+    {
+     "name": "Linobayan",
+     "psgc": "0603045038"
+    },
+    {
+     "name": "Lubog",
+     "psgc": "0603045039"
+    },
+    {
+     "name": "Nagba",
+     "psgc": "0603045040"
+    },
+    {
+     "name": "Namocon",
+     "psgc": "0603045041"
+    },
+    {
+     "name": "Napnapan Norte",
+     "psgc": "0603045042"
+    },
+    {
+     "name": "Napnapan Sur",
+     "psgc": "0603045043"
+    },
+    {
+     "name": "Olo Barroc",
+     "psgc": "0603045044"
+    },
+    {
+     "name": "Parara Norte",
+     "psgc": "0603045045"
+    },
+    {
+     "name": "Parara Sur",
+     "psgc": "0603045046"
+    },
+    {
+     "name": "San Rafael",
+     "psgc": "0603045047"
+    },
+    {
+     "name": "Sermon",
+     "psgc": "0603045048"
+    },
+    {
+     "name": "Sipitan",
+     "psgc": "0603045049"
+    },
+    {
+     "name": "Supa",
+     "psgc": "0603045050"
+    },
+    {
+     "name": "Tan Pael",
+     "psgc": "0603045051"
+    },
+    {
+     "name": "Taro",
+     "psgc": "0603045052"
+    }
+   ]
+  },
+  {
+   "name": "Tubungan",
+   "topic": "ileco1_tubungan",
+   "psgc": "0603046000",
+   "barangays": [
+    {
+     "name": "Adgao",
+     "psgc": "0603046001"
+    },
+    {
+     "name": "Ago",
+     "psgc": "0603046002"
+    },
+    {
+     "name": "Ambarihon",
+     "psgc": "0603046003"
+    },
+    {
+     "name": "Ayubo",
+     "psgc": "0603046004"
+    },
+    {
+     "name": "Bacan",
+     "psgc": "0603046005"
+    },
+    {
+     "name": "Badiang",
+     "psgc": "0603046007"
+    },
+    {
+     "name": "Bagunanay",
+     "psgc": "0603046006"
+    },
+    {
+     "name": "Balicua",
+     "psgc": "0603046008"
+    },
+    {
+     "name": "Bantayanan",
+     "psgc": "0603046009"
+    },
+    {
+     "name": "Batga",
+     "psgc": "0603046013"
+    },
+    {
+     "name": "Bato",
+     "psgc": "0603046014"
+    },
+    {
+     "name": "Bikil",
+     "psgc": "0603046015"
+    },
+    {
+     "name": "Boloc",
+     "psgc": "0603046016"
+    },
+    {
+     "name": "Bondoc",
+     "psgc": "0603046017"
+    },
+    {
+     "name": "Borong",
+     "psgc": "0603046018"
+    },
+    {
+     "name": "Buenavista",
+     "psgc": "0603046019"
+    },
+    {
+     "name": "Cadabdab",
+     "psgc": "0603046020"
+    },
+    {
+     "name": "Daga-ay",
+     "psgc": "0603046021"
+    },
+    {
+     "name": "Desposorio",
+     "psgc": "0603046022"
+    },
+    {
+     "name": "Igdampog Norte",
+     "psgc": "0603046023"
+    },
+    {
+     "name": "Igdampog Sur",
+     "psgc": "0603046024"
+    },
+    {
+     "name": "Igpaho",
+     "psgc": "0603046025"
+    },
+    {
+     "name": "Igtuble",
+     "psgc": "0603046026"
+    },
+    {
+     "name": "Ingay",
+     "psgc": "0603046027"
+    },
+    {
+     "name": "Isauan",
+     "psgc": "0603046028"
+    },
+    {
+     "name": "Jolason",
+     "psgc": "0603046029"
+    },
+    {
+     "name": "Jona",
+     "psgc": "0603046030"
+    },
+    {
+     "name": "La-ag",
+     "psgc": "0603046031"
+    },
+    {
+     "name": "Lanag Norte",
+     "psgc": "0603046032"
+    },
+    {
+     "name": "Lanag Sur",
+     "psgc": "0603046033"
+    },
+    {
+     "name": "Male",
+     "psgc": "0603046034"
+    },
+    {
+     "name": "Mayang",
+     "psgc": "0603046035"
+    },
+    {
+     "name": "Molina",
+     "psgc": "0603046036"
+    },
+    {
+     "name": "Morcillas",
+     "psgc": "0603046037"
+    },
+    {
+     "name": "Nagba",
+     "psgc": "0603046038"
+    },
+    {
+     "name": "Navillan",
+     "psgc": "0603046039"
+    },
+    {
+     "name": "Pinamacalan",
+     "psgc": "0603046040"
+    },
+    {
+     "name": "San Jose",
+     "psgc": "0603046041"
+    },
+    {
+     "name": "Sibucauan",
+     "psgc": "0603046042"
+    },
+    {
+     "name": "Singon",
+     "psgc": "0603046043"
+    },
+    {
+     "name": "Tabat",
+     "psgc": "0603046044"
+    },
+    {
+     "name": "Tagpu-an",
+     "psgc": "0603046045"
+    },
+    {
+     "name": "Talento",
+     "psgc": "0603046046"
+    },
+    {
+     "name": "Teniente Benito",
+     "psgc": "0603046047"
+    },
+    {
+     "name": "Victoria",
+     "psgc": "0603046048"
+    },
+    {
+     "name": "Zone I (Pob.)",
+     "psgc": "0603046010"
+    },
+    {
+     "name": "Zone II (Pob.)",
+     "psgc": "0603046011"
+    },
+    {
+     "name": "Zone III (Pob.)",
+     "psgc": "0603046012"
+    }
+   ]
+  }
+ ]
+}
