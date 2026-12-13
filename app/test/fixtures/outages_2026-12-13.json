@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-13T14:39:10.617046+08:00",
+  "newest_post": "2026-12-10T09:30:00+08:00",
+  "outages": [
+    {
+      "post_id": "8788b0594af4863e",
+      "kind": "scheduled",
+      "title": "NOTICE OF SCHEDULED POWER INTERRUPTION",
+      "dates": [
+        "2026-12-12"
+      ],
+      "start": "2026-12-12T06:00:00+08:00",
+      "end": "2026-12-12T12:00:00+08:00",
+      "reason": "To conduct relocation of double-circuit backbone pole obstructing private property at Balantad, Guimbal, and parallel clearing of lines.",
+      "areas": [
+        {
+          "municipality": "Guimbal",
+          "scope": "whole_except",
+          "barangays": [
+            {
+              "name": "Bacong",
+              "portion": false
+            },
+            {
+              "name": "Binanua-An",
+              "portion": false
+            },
+            {
+              "name": "Bongol San Miguel",
+              "portion": false
+            },
+            {
+              "name": "Bulungan",
+              "portion": false
+            },
+            {
+              "name": "Camangahan",
+              "portion": false
+            },
+            {
+              "name": "Igocolo",
+              "portion": false
+            },
+            {
+              "name": "Nahapay",
+              "portion": false
+            },
+            {
+              "name": "Sipitan Badiang",
+              "portion": false
+            }
+          ]
+        },
+        {
+          "municipality": "Igbaras",
+          "scope": "whole_except",
+          "barangays": [
+            {
+              "name": "Alameda",
+              "portion": false
+            },
+            {
+              "name": "Amorogtong",
+              "portion": false
+            },
+            {
+              "name": "Bagacayan",
+              "portion": false
+            },
+            {
+              "name": "Balibagan",
+              "portion": false
+            },
+            {
+              "name": "Boclod",
+              "portion": false
+            },
+            {
+              "name": "Buenavista",
+              "portion": false
+            },
+            {
+              "name": "Buga",
+              "portion": false
+            },
+            {
+              "name": "Calampitao",
+              "portion": false
+            },
+            {
+              "name": "Igpigus",
+              "portion": false
+            },
+            {
+              "name": "Lakay Doldol",
+              "portion": false
+            },
+            {
+              "name": "Lumangan",
+              "portion": false
+            },
+            {
+              "name": "Lutungan",
+              "portion": false
+            },
+            {
+              "name": "Mantangon",
+              "portion": false
+            },
+            {
+              "name": "Santa Barbara",
+              "portion": false
+            },
+            {
+              "name": "Tabiac",
+              "portion": false
+            },
+            {
+              "name": "Talayatay",
+              "portion": false
+            },
+            {
+              "name": "Taytay",
+              "portion": false
+            }
+          ]
+        },
+        {
+          "municipality": "Tigbauan",
+          "scope": "portion",
+          "barangays": [
+            {
+              "name": "Buyu-An",
+              "portion": false
+            },
+            {
+              "name": "Parara Sur",
+              "portion": true
+            },
+            {
+              "name": "Supa",
+              "portion": true
+            }
+          ]
+        }
+      ],
+      "posted_at": "2026-12-10T09:00:00+08:00",
+      "url": "https://www.facebook.com/photo.php?fbid=1203860711984592&set=a.205842095119797&type=3"
+    }
+  ]
+}
