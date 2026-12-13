@@ -50,6 +50,20 @@ One topic per municipality: `ileco1_guimbal`, `ileco1_san_joaquin`, ... (see
 message carries that town's part of the notice in `data.outage` (JSON), so the
 app can check the user's barangay and say "not affected" for excepted ones.
 
+Message format (all values are strings, as FCM requires):
+
+| key            | value                                                    |
+|----------------|----------------------------------------------------------|
+| `title`        | `Scheduled interruption: Guimbal`                        |
+| `body`         | `Sat Dec 12, 6:00 AM - 12:00 PM \| whole town except 8 barangays` |
+| `municipality` | `Guimbal`                                                |
+| `outage`       | JSON of `Outage` with only this town in `areas`; has `"truncated": true` and an empty barangay list if the list would push the message over FCM's 4 KB limit |
+
+On Android the message is **data-only** (no `notification` block), so the app
+decides whether to show an alert for the user's barangay even when it is
+closed. On iOS it also carries an APNs alert with the same title and body,
+shown to every subscriber of the topic.
+
 ### Known limits
 
 - **The website feed can lag Facebook by days.** On 2026-12-13 the site's

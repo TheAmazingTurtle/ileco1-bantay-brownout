@@ -5,6 +5,12 @@ The app subscribes each user to the topic of their municipality
 barangay lists, goes in the data payload so the app can tell a user in an
 excepted barangay that they are not affected.
 
+Android gets a data-only message (title and body are in `data`): a message
+with a `notification` block is shown by Android itself while the app is in
+the background, so the app could not hold back alerts for barangays that are
+not affected. iOS gets an APNs alert instead, because iOS does not reliably
+wake an app for data-only pushes; there every subscriber sees the alert.
+
 Without a service-account file the notifier runs in dry-run mode and only
 prints what it would send.
 """
@@ -35,6 +41,14 @@ def _when(o: Outage) -> str:
     return o.dates[0] if o.dates else ""
 
 
+# FCM rejects messages whose data payload is over 4096 bytes.
+MAX_DATA_BYTES = 3800
+
+
+def _data_size(data: dict) -> int:
+    return sum(len(k.encode()) + len(v.encode()) for k, v in data.items())
+
+
 def message_for(o: Outage, municipality: str) -> dict:
     area = next(a for a in o.areas if a.municipality == municipality)
     scope = {
@@ -43,15 +57,21 @@ def message_for(o: Outage, municipality: str) -> dict:
         "portion": f"parts: {', '.join(b.name for b in area.barangays[:4])}" + ("..." if len(area.barangays) > 4 else ""),
         "listed": "see details",
     }[area.scope]
-    return {
-        "topic": topic(municipality),
-        "title": f"{KIND_LABEL.get(o.kind, 'Advisory')}: {municipality}",
-        "body": " | ".join(x for x in (_when(o), scope) if x),
-        # FCM data values must be strings.
-        # Only this town's area goes in, to stay under FCM's 4 KB data limit.
-        "data": {"outage": json.dumps({**o.to_dict(), "areas": [asdict(area)]}, ensure_ascii=False),
-                 "municipality": municipality},
-    }
+    title = f"{KIND_LABEL.get(o.kind, 'Advisory')}: {municipality}"
+    body = " | ".join(x for x in (_when(o), scope) if x)
+    # Only this town's area goes in, to stay under FCM's 4 KB data limit.
+    outage = {**o.to_dict(), "areas": [asdict(area)]}
+    # FCM data values must be strings.
+    data = {"title": title, "body": body, "municipality": municipality,
+            "outage": json.dumps(outage, ensure_ascii=False)}
+    if _data_size(data) > MAX_DATA_BYTES:
+        # Very long barangay list: send the notice without it. The app treats
+        # "truncated" as "may be affected" and shows the full list from
+        # outages.json.
+        outage["areas"] = [{**asdict(area), "barangays": []}]
+        outage["truncated"] = True
+        data["outage"] = json.dumps(outage, ensure_ascii=False)
+    return {"topic": topic(municipality), "title": title, "body": body, "data": data}
 
 
 class Notifier:
@@ -75,9 +95,17 @@ class Notifier:
                 m = self._messaging
                 m.send(m.Message(
                     topic=msg["topic"],
-                    notification=m.Notification(title=msg["title"], body=msg["body"]),
                     data=msg["data"],
+                    # No top-level notification: the Android app decides
+                    # whether to show one, from the user's barangay.
                     android=m.AndroidConfig(priority="high"),
+                    apns=m.APNSConfig(
+                        headers={"apns-priority": "10"},
+                        payload=m.APNSPayload(aps=m.Aps(
+                            alert=m.ApsAlert(title=msg["title"], body=msg["body"]),
+                            sound="default",
+                        )),
+                    ),
                 ))
             sent.append(msg)
         return sent
