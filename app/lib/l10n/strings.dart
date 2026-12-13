@@ -32,6 +32,8 @@ abstract class AppStrings {
   String get settings;
   String get myTowns;
   String get editTowns;
+  String get barangay;
+  String get done;
 
   // Home
   String get tabInterruptions;
@@ -58,13 +60,16 @@ abstract class AppStrings {
 
   // Notices
   String kind(OutageKind k);
-  String status(Status s);
+  /// [kind] matters for notices that end an interruption (restored,
+  /// cancelled): "Affected" would read wrongly there.
+  String status(Status s, [OutageKind kind = OutageKind.scheduled]);
   String why(Relevance r);
   String when(Outage o);
   String get affectedAreas;
   String scope(AreaScope s);
   String get partOf;
   String unmatched(List<String> names);
+  String get details;
 
   // Notifications
   String get channelName;
@@ -127,6 +132,10 @@ class EnStrings implements AppStrings {
   String get myTowns => 'My towns';
   @override
   String get editTowns => 'Change towns and barangays';
+  @override
+  String get barangay => 'Barangay';
+  @override
+  String get done => 'Done';
 
   @override
   String get tabInterruptions => 'Interruptions';
@@ -183,10 +192,14 @@ class EnStrings implements AppStrings {
       };
 
   @override
-  String status(Status s) => switch (s) {
-        Status.affected => 'Affected',
-        Status.maybeAffected => 'May be affected',
-        Status.notAffected => 'Not affected',
+  String status(Status s, [OutageKind kind = OutageKind.scheduled]) =>
+      switch ((s, kind == OutageKind.restored || kind == OutageKind.cancelled)) {
+        (Status.affected, false) => 'Affected',
+        (Status.maybeAffected, false) => 'May be affected',
+        (Status.notAffected, false) => 'Not affected',
+        (Status.affected, true) => 'Your area',
+        (Status.maybeAffected, true) => 'May be your area',
+        (Status.notAffected, true) => 'Not your area',
       };
 
   @override
@@ -239,11 +252,14 @@ class EnStrings implements AppStrings {
       'Not matched to a PSGC barangay name: ${names.join(', ')}. Check the notice if one of these is yours.';
 
   @override
+  String get details => 'Details';
+
+  @override
   String get channelName => 'Power interruption alerts';
   @override
   String get channelDescription => 'ILECO I notices that affect or may affect your barangay';
   @override
   String notificationTitle(Outage o, String municipality) => '${kind(o.kind)}: $municipality';
   @override
-  String notificationBody(Outage o, Relevance r) => '${status(r.status)} · ${when(o)}';
+  String notificationBody(Outage o, Relevance r) => '${status(r.status, o.kind)} · ${when(o)}';
 }
