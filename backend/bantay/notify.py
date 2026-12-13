@@ -89,23 +89,27 @@ class Notifier:
         sent = []
         for muni in dict.fromkeys(o.municipalities()):
             msg = message_for(o, muni)
-            if self.dry_run:
-                print(f"[dry-run] -> {msg['topic']}: {msg['title']} | {msg['body']}")
-            else:
-                m = self._messaging
-                m.send(m.Message(
-                    topic=msg["topic"],
-                    data=msg["data"],
-                    # No top-level notification: the Android app decides
-                    # whether to show one, from the user's barangay.
-                    android=m.AndroidConfig(priority="high"),
-                    apns=m.APNSConfig(
-                        headers={"apns-priority": "10"},
-                        payload=m.APNSPayload(aps=m.Aps(
-                            alert=m.ApsAlert(title=msg["title"], body=msg["body"]),
-                            sound="default",
-                        )),
-                    ),
-                ))
+            self.deliver(msg)
             sent.append(msg)
         return sent
+
+    def deliver(self, msg: dict) -> None:
+        """Send one message built by message_for."""
+        if self.dry_run:
+            print(f"[dry-run] -> {msg['topic']}: {msg['title']} | {msg['body']}")
+        else:
+            m = self._messaging
+            m.send(m.Message(
+                topic=msg["topic"],
+                data=msg["data"],
+                # No top-level notification: the Android app decides
+                # whether to show one, from the user's barangay.
+                android=m.AndroidConfig(priority="high"),
+                apns=m.APNSConfig(
+                    headers={"apns-priority": "10"},
+                    payload=m.APNSPayload(aps=m.Aps(
+                        alert=m.ApsAlert(title=msg["title"], body=msg["body"]),
+                        sound="default",
+                    )),
+                ),
+            ))

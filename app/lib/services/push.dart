@@ -13,6 +13,7 @@ import 'dart:convert';
 
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:flutter/foundation.dart' show kDebugMode;
 import 'package:flutter/widgets.dart';
 
 import '../data/store.dart';
@@ -61,6 +62,9 @@ Future<void> firebaseBackgroundHandler(RemoteMessage message) async {
   await Push.handle(message, display: true);
 }
 
+/// Topic for test notices; debug builds only.
+const testTopic = 'ileco1_test';
+
 class Push {
   /// False when Firebase is not configured in this build.
   static bool available = false;
@@ -102,9 +106,10 @@ class Push {
     final r = incoming.relevance;
     if (display && r.status.shouldAlert) {
       final o = incoming.alert.outage;
+      final test = m.from == '/topics/$testTopic' ? '[TEST] ' : '';
       await LocalNotifications.show(
         incoming.alert.id,
-        strings.notificationTitle(o, r.municipality),
+        test + strings.notificationTitle(o, r.municipality),
         strings.notificationBody(o, r),
       );
     }
@@ -130,7 +135,11 @@ class Push {
   static Future<void> syncTopics(List<Follow> follows, AreaDirectory dir, Store store) async {
     if (!available) return;
     final fm = FirebaseMessaging.instance;
-    final want = {for (final f in follows) ?dir.byName(f.municipality)?.topic};
+    final want = {
+      for (final f in follows) ?dir.byName(f.municipality)?.topic,
+      // Test notices from backend/tools/send_test_push.py; never in release builds.
+      if (kDebugMode) testTopic,
+    };
     final have = await store.subscribedTopics();
     final now = <String>{};
     for (final t in have.difference(want)) {
