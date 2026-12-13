@@ -98,6 +98,17 @@ void main() {
       expect(r.why, Why.partListed);
     });
 
+    test('portion: listed under a different spelling is "may be affected"', () {
+      final o = Outage.fromJson({
+        'post_id': 's', 'kind': 'scheduled', 'title': '',
+        'areas': [{'municipality': 'Tigbauan', 'scope': 'portion', 'barangays': [{'name': 'Parara Sr', 'portion': false}]}],
+      });
+      final r = rel(o, 'Tigbauan', 'Parara Sur');
+      expect(r.status, Status.maybeAffected);
+      expect(r.why, Why.listedSpelledDifferently);
+      expect(rel(o, 'Tigbauan', 'Parara Norte').status, Status.notAffected);
+    });
+
     test('portion: a barangay not listed is not affected', () {
       expect(rel(dec12, 'Tigbauan', 'Parara Norte').status, Status.notAffected);
     });

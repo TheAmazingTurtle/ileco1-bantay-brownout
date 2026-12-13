@@ -17,7 +17,9 @@ name: Check ileco1.com
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub may start runs late, or skip some, when busy
+    # Every 15 minutes, off the hour: GitHub delays (and sometimes drops)
+    # scheduled runs when busy, worst at the start of each hour.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}       # "Run workflow" button, for testing
 
 permissions:
