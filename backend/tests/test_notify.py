@@ -53,3 +53,17 @@ def test_android_gets_data_only_and_ios_gets_an_alert(monkeypatch):
     assert m.android.priority == "high"
     assert m.data["title"] == "Scheduled interruption: Oton"
     assert m.apns.payload.aps.alert.title == "Scheduled interruption: Oton"
+
+
+def test_push_matches_the_apps_fixture():
+    """app/test/push_test.dart reads this same file. If the message format
+    changes on purpose, regenerate the fixture and update the app."""
+    from pathlib import Path
+
+    fixtures = Path(__file__).resolve().parents[2] / "app" / "test" / "fixtures"
+    d = json.loads((fixtures / "outages_2026-12-13.json").read_text(encoding="utf-8"))["outages"][0]
+    o = Outage(**{**d, "areas": [Area(a["municipality"], a["scope"], [Barangay(**b) for b in a["barangays"]])
+                                 for a in d["areas"]]})
+    expected = json.loads((fixtures / "push_data_2026-12-12.json").read_text(encoding="utf-8"))
+    for muni, data in expected.items():
+        assert message_for(o, muni)["data"] == data
